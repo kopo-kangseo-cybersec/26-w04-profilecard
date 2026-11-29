@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">프로필 일러스트</title>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dcecff"/>
+      <stop offset="1" stop-color="#9fc5ef"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#244b7d"/>
+      <stop offset="1" stop-color="#142b4b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="80" fill="url(#background)"/>
+  <path d="M29 160c3-29 22-46 51-46s48 17 51 46" fill="url(#shirt)"/>
+  <path d="M62 105h36v25c-10 10-26 10-36 0z" fill="#d89c7e"/>
+  <ellipse cx="80" cy="72" fill="#efb997" rx="34" ry="40"/>
+  <path d="M45 73c-5-26 8-48 34-48 24 0 38 16 36 42-9-3-16-12-19-21-9 12-29 17-51 17z" fill="#26364d"/>
+  <path d="M54 82c3 2 7 2 10 0m32 0c3 2 7 2 10 0" fill="none" stroke="#674b48" stroke-linecap="round" stroke-width="2.5"/>
+  <path d="M73 96c4 3 10 3 14 0" fill="none" stroke="#a95758" stroke-linecap="round" stroke-width="2.5"/>
+</svg>
