@@ -1,12 +1,13 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const socialLinks = document.querySelectorAll(".social-link");
+  const clickableLinks = document.querySelectorAll(".social-link, .link-button");
 
-  socialLinks.forEach((link) => {
+  clickableLinks.forEach((link) => {
     link.addEventListener("click", () => {
-      const label = link.getAttribute("aria-label");
-      if (label) {
-        console.log(`${label} 링크로 이동합니다.`);
-      }
+      const label =
+        link.getAttribute("aria-label") ||
+        link.querySelector("strong")?.textContent ||
+        "외부";
+      console.log(`${label} 링크로 이동합니다.`);
     });
   });
 });

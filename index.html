@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>프로필 카드</title>
+    <title>김태윤 | 프로필 카드</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -12,20 +12,23 @@
         <div class="avatar-wrapper">
           <img
             class="profile-avatar"
-            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' fill='%23e0e7ff'/><circle cx='60' cy='46' r='22' fill='%234f46e5'/><path d='M24 106c4-20 18-32 36-32s32 12 36 32' fill='%234f46e5'/></svg>"
-            alt="프로필 사진"
+            src="assets/avatar.svg"
+            alt="김태윤 프로필 사진"
           />
         </div>
 
         <div class="profile-info">
-          <h1 class="profile-name">홍길동</h1>
-          <p class="profile-bio">웹과 인터랙션을 배우며 성장하는 개발자입니다.</p>
+          <h1 class="profile-name">김태윤</h1>
+          <p class="profile-role">Web &amp; Software Developer</p>
+          <p class="profile-bio">
+            새로운 기술을 직접 만들고 기록하며 성장하는 것을 좋아합니다.
+          </p>
         </div>
 
         <nav class="social-links" aria-label="SNS 링크">
           <a
             class="social-link"
-            href="https://github.com"
+            href="https://github.com/taeyoon-hack"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -65,6 +68,58 @@
             </svg>
           </a>
         </nav>
+
+        <div class="divider" role="separator"></div>
+
+        <section class="link-section" aria-label="주요 링크 목록">
+          <a
+            class="link-button"
+            href="https://github.com/taeyoon-hack?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="link-button-left">
+              <span class="link-icon" aria-hidden="true">💻</span>
+              <span class="link-text">
+                <strong>GitHub 프로젝트</strong>
+                <small>진행 중인 코드와 저장소 모음</small>
+              </span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a
+            class="link-button"
+            href="https://taeyoon-hack.github.io"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="link-button-left">
+              <span class="link-icon" aria-hidden="true">🗂️</span>
+              <span class="link-text">
+                <strong>포트폴리오 허브</strong>
+                <small>작업물과 학습 기록 정리</small>
+              </span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a
+            class="link-button"
+            href="https://velog.io"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="link-button-left">
+              <span class="link-icon" aria-hidden="true">✍️</span>
+              <span class="link-text">
+                <strong>개발 블로그</strong>
+                <small>배운 개념과 트러블슈팅 노트</small>
+              </span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </a>
+        </section>
       </section>
     </main>
 
