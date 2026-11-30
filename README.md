@@ -25,11 +25,11 @@
 
 - GitHub: [github.com/oska0706](https://github.com/oska0706)
 
-## 배포 예정 주소
+## 배포 주소
 
-GitHub Pages 배포를 준비 중입니다.
+GitHub Pages에 배포했으며 실제 접속과 다크모드 전환을 확인했습니다.
 
-- 예정 주소: [https://oska0706.github.io/26-w04-profilecard-/](https://oska0706.github.io/26-w04-profilecard-/)
+- 배포 주소: [https://oska0706.github.io/26-w04-profilecard-/](https://oska0706.github.io/26-w04-profilecard-/)
 
 ## 프로젝트 파일
 
