@@ -1,0 +1,311 @@
+/* CSS 변수를 이용한 회색 · 하늘색 · 푸른 계열 라이트/다크 색상 정의 */
+:root {
+  color-scheme: light dark;
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --sky-accent: #7dd3fc;
+  --bg-gradient: linear-gradient(135deg, #cbd5e1 0%, #bae6fd 50%, #93c5fd 100%);
+  --card-gradient: linear-gradient(175deg, #f8fafc 0%, #e2e8f0 45%, #e0f2fe 100%);
+  --header-gradient: linear-gradient(135deg, #94a3b8 0%, #7dd3fc 52%, #60a5fa 100%);
+  --button-primary-gradient: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+  --link-bg: #f1f5f9;
+  --link-hover-bg: #dbeafe;
+  --link-border: #cbd5e1;
+  --text-main: #1e293b;
+  --text-sub: #475569;
+  --border-img: #e0f2fe;
+  --shadow: 0 18px 36px rgba(30, 41, 59, 0.16);
+}
+
+/* 시스템 다크모드 또는 수동 다크모드([data-theme="dark"]) 적용 */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --primary-color: #38bdf8;
+    --primary-hover: #7dd3fc;
+    --sky-accent: #7dd3fc;
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0c4a6e 100%);
+    --card-gradient: linear-gradient(175deg, #1e293b 0%, #172554 100%);
+    --header-gradient: linear-gradient(135deg, #475569 0%, #0284c7 55%, #1d4ed8 100%);
+    --button-primary-gradient: linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%);
+    --link-bg: #273449;
+    --link-hover-bg: #1e3a5f;
+    --link-border: #475569;
+    --text-main: #f1f5f9;
+    --text-sub: #cbd5e1;
+    --border-img: #334155;
+    --shadow: 0 20px 42px rgba(0, 0, 0, 0.5);
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --primary-color: #38bdf8;
+  --primary-hover: #7dd3fc;
+  --sky-accent: #7dd3fc;
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0c4a6e 100%);
+  --card-gradient: linear-gradient(175deg, #1e293b 0%, #172554 100%);
+  --header-gradient: linear-gradient(135deg, #475569 0%, #0284c7 55%, #1d4ed8 100%);
+  --button-primary-gradient: linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%);
+  --link-bg: #273449;
+  --link-hover-bg: #1e3a5f;
+  --link-border: #475569;
+  --text-main: #f1f5f9;
+  --text-sub: #cbd5e1;
+  --border-img: #334155;
+  --shadow: 0 20px 42px rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+/* 기본 리셋 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Gaegu', system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif;
+  min-block-size: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-gradient);
+  padding: 20px;
+  transition: background 0.3s ease;
+}
+
+/* 카드 컨테이너 (회색·하늘색 그라데이션 & 둥근 모서리) */
+.card-container {
+  inline-size: 100%;
+  max-inline-size: 385px;
+  background: var(--card-gradient);
+  border: 2px solid var(--link-border);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-container:hover {
+    transform: translateY(-6px);
+  }
+}
+
+/* 카드 헤더 배경 & 우측 상단 다크모드 버튼 */
+.card-header {
+  block-size: 126px;
+  background: var(--header-gradient);
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 14px 16px;
+}
+
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 36px;
+  padding: 6px 14px;
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  border-radius: 999px;
+  background-color: rgba(51, 65, 85, 0.42);
+  color: #ffffff;
+  font-family: 'Gaegu', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.theme-toggle-btn:hover {
+  background-color: rgba(51, 65, 85, 0.65);
+}
+
+/* 카드 바디 */
+.card-body {
+  padding: 0 24px 30px;
+  position: relative;
+}
+
+/* 원형 프로필 이미지 */
+.profile-img-container {
+  inline-size: 112px;
+  block-size: 112px;
+  margin: -56px auto 14px;
+  border-radius: 50%;
+  border: 5px solid var(--border-img);
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(30, 41, 59, 0.18);
+  background-color: var(--link-bg);
+}
+
+.profile-img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-container:hover .profile-img {
+    transform: scale(1.05);
+  }
+}
+
+/* 이름 & 직함 */
+.profile-name {
+  font-family: 'Gaegu', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text-main);
+  margin-block-end: 4px;
+}
+
+.profile-role {
+  display: inline-block;
+  padding: 4px 14px;
+  border: 1px solid var(--link-border);
+  border-radius: 999px;
+  background-color: var(--link-hover-bg);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-block-end: 14px;
+}
+
+/* 한 줄 소개 */
+.profile-bio {
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--text-sub);
+  line-height: 1.55;
+  margin-block-end: 20px;
+  word-break: keep-all;
+}
+
+/* SNS 아이콘 영역 */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-block-end: 22px;
+}
+
+.social-btn {
+  inline-size: 44px;
+  block-size: 44px;
+  border: 1.5px solid var(--link-border);
+  border-radius: 50%;
+  background-color: var(--link-bg);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1.15rem;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.social-btn:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.social-btn.github:hover {
+  background-color: #475569;
+}
+
+.social-btn.linkedin:hover {
+  background-color: #0284c7;
+}
+
+.social-btn.instagram:hover {
+  background-color: #60a5fa;
+  color: #0f172a;
+}
+
+/* 링크 버튼 섹션 */
+.link-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.link-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  inline-size: 100%;
+  min-block-size: 48px;
+  padding: 10px 16px;
+  border: 1.5px solid var(--link-border);
+  border-radius: 999px;
+  background-color: var(--link-bg);
+  color: var(--text-main);
+  font-family: 'Gaegu', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.link-btn:hover {
+  border-color: var(--primary-color);
+  background-color: var(--link-hover-bg);
+  transform: translateY(-2px);
+}
+
+.link-btn--primary {
+  border-color: transparent;
+  background: var(--button-primary-gradient);
+  color: #ffffff;
+}
+
+.link-btn--primary:hover {
+  filter: brightness(1.05);
+  color: #ffffff;
+}
+
+:root[data-theme='dark'] .link-btn--primary {
+  color: #0f172a;
+}
+
+:root[data-theme='dark'] .link-btn--primary:hover {
+  color: #0f172a;
+}
+
+/* 키보드 포커스 표시 */
+:where(a:any-link, button):focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+/* 반응형 미디어 쿼리 */
+@media (max-width: 480px) {
+  body {
+    padding: 16px;
+  }
+
+  .card-container {
+    max-inline-size: 100%;
+  }
+
+  .profile-name {
+    font-size: 1.95rem;
+  }
+
+  .profile-bio {
+    font-size: 1.05rem;
+  }
+}
